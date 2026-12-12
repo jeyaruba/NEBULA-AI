@@ -1,0 +1,18 @@
+# Web interface
+streamlit>=1.50,<2.0
+
+# LangChain (RAG pipeline)
+langchain-core>=1.0,<2.0
+langchain-text-splitters>=1.0,<2.0
+langchain-community>=0.4,<0.5     # provides the FAISS vector store wrapper
+langchain-groq>=1.0,<2.0          # Groq chat model (also installs the `groq` SDK)
+langchain-huggingface>=1.0,<2.0   # HuggingFace embeddings wrapper
+
+# Embeddings and vector database
+sentence-transformers>=3.0         # installs PyTorch automatically (large download)
+faiss-cpu>=1.8
+
+# PDF reading, environment variables, token counting
+pypdf>=5.0
+python-dotenv>=1.0
+tiktoken>=0.8
